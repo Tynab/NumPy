@@ -7,10 +7,7 @@ Thực hiện các yêu cầu sau với dữ liệu 'vn_housing_dataset.csv':
 5. Lưu lại dữ liệu đã làm sạch, chuẩn hóa, loại bỏ bất thường… vào file csv khác
 
 # CÁCH CHẠY
-Các tệp CSV được lưu bằng [Git LFS](https://git-lfs.com), nên cần cài Git LFS trước. Nếu notebook báo `KeyError` với tên cột, CSV đang là tệp con trỏ: chạy `git lfs pull`.
-
 ```bash
-git lfs install
 git clone https://github.com/Tynab/NumPy.git
 cd NumPy
 pip install -r requirements.txt
@@ -20,7 +17,7 @@ jupyter notebook DA08_BaiTap12345_An.ipynb
 # KẾT QUẢ
 | Tệp | Nội dung |
 | --- | --- |
-| `vn_housing_dataset.csv` | Dữ liệu gốc: 82.496 tin đăng, từ 05/08/2019 đến 05/08/2020. |
+| `vn_housing_dataset.csv` | Dữ liệu gốc: 82.496 tin đăng, từ 05/08/2019 đến 05/08/2020. Số điện thoại trong cột địa chỉ đã được che. |
 | `data_valid.csv` | 14.541 dòng đạt mọi điều kiện. Số đo và giá là số, đơn vị nằm trong tên cột. |
 | `data_invalid.csv` | 67.955 dòng bị loại, giữ nguyên giá trị gốc và có thêm cột `Lý do`. |
 
